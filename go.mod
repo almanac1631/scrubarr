@@ -7,7 +7,7 @@ toolchain go1.27.4
 require (
 	github.com/autobrr/go-rtorrent v1.13.0
 	github.com/gdm85/go-libdeluge v0.6.0
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/gorilla/handlers v1.5.2
 	github.com/knadh/koanf/parsers/toml/v2 v2.2.2
 	github.com/knadh/koanf/providers/file v1.2.1
