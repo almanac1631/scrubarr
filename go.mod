@@ -2,7 +2,7 @@ module github.com/almanac1631/scrubarr
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/autobrr/go-rtorrent v1.13.0
