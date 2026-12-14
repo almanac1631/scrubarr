@@ -96,4 +96,6 @@ golang.org/x/term v0.49.0 h1:oW3KVlANijdXEC55bgoaNdUeP5RwPj3Wlfc+I41q3+U=
 golang.org/x/term v0.49.0/go.mod h1:98Ti7e/jKtf56IfbLHjzwo63eyvRZGwnEtVJcqzstEM=
 golift.io/starr v1.4.1 h1:EthN/Fp9ZHh1vNBVujdA/VXONhYGUZT2xhohpANmGaA=
 golift.io/starr v1.4.1/go.mod h1:Oz8bBp9Rg697u5oxSbF4LmFn9iV3nHx/cF3DH/fyhdY=
+golift.io/starr v1.5.0 h1:2m8QQlF9RE9bxj+Kp0mSetPP27hLSNdzJ0Cm+6AkL9g=
+golift.io/starr v1.5.0/go.mod h1:v2B1TXkqW3geHRIrspgmwkhDPlD5PAgH0Z1M9HGKh6M=
 gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405/go.mod h1:Co6ibVJAznAaIkqp8huTwlJQCZ016jof/cbN4VW5Yz0=

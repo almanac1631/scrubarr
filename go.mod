@@ -17,7 +17,7 @@ require (
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/crypto v0.61.0
 	golang.org/x/term v0.49.0
-	golift.io/starr v1.4.1
+	golift.io/starr v1.5.0
 )
 
 require (
